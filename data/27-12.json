@@ -12,7 +12,7 @@
     "createdAt": "2024-03-17T06:55:54.076Z",
     "updatedAt": "2024-03-17T06:55:54.076Z",
     "original_date": "27-12-2014",
-    "hijri_date": "5 Rabi' al-Awwal, 1436 AH"
+    "hijri_date": "#NAME?"
   },
   {
     "id": 729,
@@ -42,7 +42,7 @@
     "createdAt": "2025-11-28T10:49:29.329Z",
     "updatedAt": "2025-11-28T10:49:29.329Z",
     "original_date": "27-12-2013",
-    "hijri_date": "24 Mahe Safar, 1435 AH"
+    "hijri_date": "#NAME?"
   },
   {
     "id": 869,
@@ -72,6 +72,6 @@
     "createdAt": "2025-12-27T00:43:32.755Z",
     "updatedAt": "2025-12-27T00:43:32.755Z",
     "original_date": "27-12-1981",
-    "hijri_date": "1 Rabi' al-Awwal, 1402 AH"
+    "hijri_date": "#NAME?"
   }
 ]
