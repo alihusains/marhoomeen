@@ -5937,7 +5937,7 @@
     "createdAt": "2024-08-12T18:27:07.293Z",
     "updatedAt": "2024-08-12T18:27:07.293Z",
     "original_date": "25-07-2021",
-    "hijri_date": "#ERROR!"
+    "hijri_date": "15 Dhuʻl-Hijjah, 1442 AH"
   },
   {
     "id": "",
@@ -9642,7 +9642,7 @@
     "createdAt": "2025-05-01T21:53:12.406Z",
     "updatedAt": "2025-05-01T21:53:12.406Z",
     "original_date": "18-03-2024",
-    "hijri_date": "8 Mahe Ramadhan, 1445 AH"
+    "hijri_date": "#ERROR!"
   },
   {
     "id": "",
@@ -18791,6 +18791,36 @@
     "gender": "male",
     "createdAt": "2026-12-09T14:55:26.415Z",
     "updatedAt": "2026-12-09T14:55:26.415Z",
+    "original_date": "",
+    "hijri_date": ""
+  },
+  {
+    "id": 1254,
+    "name": "Haseena banu D/O Bakar Ali jumani W/O Ali Hussain Abdul Husain Badami",
+    "died": "2022-12-13T00:00:00.000Z",
+    "place": "Rajula Gujrat india",
+    "email": "raj.1963@hotmail.com",
+    "phone": 3002000257,
+    "initiatedBy": "Rajab Ali Badami",
+    "status": "",
+    "gender": "female",
+    "createdAt": "2026-12-12T16:49:26.402Z",
+    "updatedAt": "2026-12-12T16:49:26.402Z",
+    "original_date": "",
+    "hijri_date": ""
+  },
+  {
+    "id": 1255,
+    "name": "Haseena banu D/O Bakar Ali Jumani",
+    "died": "2022-12-13T00:00:00.000Z",
+    "place": "Rajula India",
+    "email": "raj.1963@hotmail.com",
+    "phone": 3002000257,
+    "initiatedBy": "Rajab Ali Badami",
+    "status": "",
+    "gender": "female",
+    "createdAt": "2026-12-12T16:55:41.839Z",
+    "updatedAt": "2026-12-12T16:55:41.839Z",
     "original_date": "",
     "hijri_date": ""
   }
