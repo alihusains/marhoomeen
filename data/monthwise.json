@@ -2751,21 +2751,6 @@
     },
     {
       "id": "",
-      "name": "મરહુમા કુલશુમબેન હસનઅલી ગની",
-      "died": "2025-12-13T00:00:00.000Z",
-      "place": "કાણોદર ગુજરાત ઇન્ડિયા ",
-      "email": "anishthara1564@gmail.com",
-      "phone": 430887864,
-      "initiatedBy": "Anismahendi",
-      "status": true,
-      "gender": "female",
-      "createdAt": "2025-12-13T22:52:49.347Z",
-      "updatedAt": "2025-12-13T22:52:49.347Z",
-      "original_date": "13-12-2025",
-      "hijri_date": "23 Jumada al-Akhir, 1447 AH"
-    },
-    {
-      "id": "",
       "name": "મરહુમ મહમુદઅલી વલીમહમદ રવજાણી",
       "died": "1982-12-15T00:00:00.000Z",
       "place": "મોણપર ગુજરાત ઇન્ડિયા ",
@@ -2988,6 +2973,21 @@
       "updatedAt": "2025-12-27T00:58:21.003Z",
       "original_date": "21-12-2011",
       "hijri_date": "26 Mahe Muharram, 1433 AH"
+    },
+    {
+      "id": "",
+      "name": "મરહુમ અનવરઅલી ગુલામઅબ્બાસ સુણસરા",
+      "died": "1995-12-14T00:00:00.000Z",
+      "place": "મેતા કાણોદર ગુજરાત ઇન્ડિયા ",
+      "email": "aalam4angola@gmail.com",
+      "phone": 9712037178,
+      "initiatedBy": "Alimhusen gulambhai balva",
+      "status": true,
+      "gender": "male",
+      "createdAt": "2025-12-27T00:58:23.044Z",
+      "updatedAt": "2025-12-27T00:58:23.044Z",
+      "original_date": "14-12-1995",
+      "hijri_date": "22 Mahe Rajab, 1416 AH"
     }
   ],
   "02": [
@@ -7180,7 +7180,7 @@
       "createdAt": "2025-05-01T21:53:12.406Z",
       "updatedAt": "2025-05-01T21:53:12.406Z",
       "original_date": "18-03-2024",
-      "hijri_date": "#ERROR!"
+      "hijri_date": "8 Mahe Ramadhan, 1445 AH"
     },
     {
       "id": "",
@@ -12924,21 +12924,6 @@
     }
   ],
   "undefined": [
-    {
-      "id": "",
-      "name": "મરહુમ અનવરઅલી ગુલામઅબ્બાસ સુણસરા",
-      "died": "1995-12-14T00:00:00.000Z",
-      "place": "મેતા કાણોદર ગુજરાત ઇન્ડિયા ",
-      "email": "aalam4angola@gmail.com",
-      "phone": 9712037178,
-      "initiatedBy": "Alimhusen gulambhai balva",
-      "status": true,
-      "gender": "male",
-      "createdAt": "2025-12-27T00:58:23.044Z",
-      "updatedAt": "2025-12-27T00:58:23.044Z",
-      "original_date": "",
-      "hijri_date": ""
-    },
     {
       "id": "",
       "name": "મરહુમ વાજીદઅલી ઈસ્માઈલભાઈ નોંદોલીયા",
