@@ -18823,5 +18823,35 @@
     "updatedAt": "2026-12-14T12:03:28.040Z",
     "original_date": "",
     "hijri_date": ""
+  },
+  {
+    "id": 1257,
+    "name": "sheralibhai aladin bhai lakhani",
+    "died": "2015-12-05T00:00:00.000Z",
+    "place": "rajula",
+    "email": "wadiabashira@gmail.com",
+    "phone": 9723942762,
+    "initiatedBy": "samina ben Wadia ",
+    "status": "",
+    "gender": "male",
+    "createdAt": "2026-12-17T09:41:35.428Z",
+    "updatedAt": "2026-12-17T09:41:35.428Z",
+    "original_date": "",
+    "hijri_date": ""
+  },
+  {
+    "id": 1258,
+    "name": "Bashira ben raja hussain marchant",
+    "died": "2015-07-02T00:00:00.000Z",
+    "place": "mahuva",
+    "email": "wadiabashira@gmail.com",
+    "phone": 9723942762,
+    "initiatedBy": "samina ben Wadia ",
+    "status": "",
+    "gender": "female",
+    "createdAt": "2026-12-17T09:41:40.128Z",
+    "updatedAt": "2026-12-17T09:41:40.128Z",
+    "original_date": "",
+    "hijri_date": ""
   }
 ]
