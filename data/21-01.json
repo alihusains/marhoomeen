@@ -1,6 +1,6 @@
 [
   {
-    "id": "",
+    "id": 324,
     "name": "મરહુમા સૈયદા કુબરાબેગમ મુરતુઝાઅલી",
     "died": "1999-01-21T00:00:00.000Z",
     "place": "અમદાવાદ ગુજરાત ઇન્ડિયા ",
@@ -13,5 +13,20 @@
     "updatedAt": "2024-05-31T17:07:02.946Z",
     "original_date": "21-01-1999",
     "hijri_date": "4 Shawwal, 1419 AH"
+  },
+  {
+    "id": 878,
+    "name": "મરહુમ કૌસરઅલી ઈસ્માઈલભાઈ નોંદોલીયા",
+    "died": "2003-01-21T00:00:00.000Z",
+    "place": "મેતા કાણોદર ગુજરાત ઇન્ડિયા ",
+    "email": "aalam4angola@gmail.com",
+    "phone": 9712037178,
+    "initiatedBy": "Alimhusen gulambhai balva",
+    "status": true,
+    "gender": "male",
+    "createdAt": "2025-12-27T01:11:44.126Z",
+    "updatedAt": "2025-12-27T01:11:44.126Z",
+    "original_date": "21-01-2003",
+    "hijri_date": "19 Dhuʻl-Qiʻdah, 1423 AH"
   }
 ]
